@@ -1,0 +1,281 @@
+
+/* ==============================
+   GENERAL RESET
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ==============================
+   BODY BACKGROUND
+============================== */
+
+body {
+    min-height: 100vh;
+    padding: 35px 15px;
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+    color: #333;
+}
+
+/* ==============================
+   MAIN FORM CONTAINER
+============================== */
+
+.container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* ==============================
+   MAIN HEADING
+============================== */
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    color: #5b45b5;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   SECTION HEADINGS
+============================== */
+
+h3 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 13px 16px;
+    margin-top: 28px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #667eea, #764ba2);
+}
+
+/* ==============================
+   FORM LABELS
+============================== */
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+    margin-top: 15px;
+    margin-bottom: 7px;
+}
+
+/* ==============================
+   INPUT FIELDS
+============================== */
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1.5px solid #dedcf0;
+    border-radius: 8px;
+    background-color: #fafaff;
+    font-size: 14px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+/* Input Placeholder */
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaa;
+}
+
+/* Input Focus Effect */
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #7654d6;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(118, 84, 214, 0.13);
+}
+
+/* Dropdown */
+
+select {
+    cursor: pointer;
+}
+
+/* Textarea */
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/* ==============================
+   CHECKBOX SECTION
+============================== */
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #f4f1ff;
+    border: 1px solid #e2dcff;
+    border-radius: 8px;
+}
+
+.checkbox input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: #7654d6;
+    cursor: pointer;
+}
+
+.checkbox label {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+    cursor: pointer;
+}
+
+/* ==============================
+   BUTTONS
+============================== */
+
+button {
+    padding: 13px 22px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Reset Button */
+
+.reset-btn {
+    background-color: #eef0f5;
+    color: #555;
+    border: 1px solid #dfe2e9;
+}
+
+.reset-btn:hover {
+    background-color: #dfe2e9;
+    transform: translateY(-2px);
+}
+
+/* Submit Button */
+
+.submit-btn {
+    background: linear-gradient(90deg, #667eea, #764ba2);
+    color: #ffffff;
+    box-shadow: 0 5px 12px rgba(102, 126, 234, 0.25);
+}
+
+.submit-btn:hover {
+    background: linear-gradient(90deg, #5368d5, #653b91);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(102, 126, 234, 0.35);
+}
+
+/* Button Group */
+
+.button-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .container {
+        padding: 22px 18px;
+        border-radius: 13px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    h3 {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .button-group {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* ==============================
+   SMALL ANIMATION
+============================== */
+
+.container {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

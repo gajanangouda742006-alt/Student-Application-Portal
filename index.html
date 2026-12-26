@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Application Form</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- jQuery Library -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- JavaScript File -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Application Form</h2>
+        <p>Please fill in the details below.</p>
+
+        <form id="studentForm"
+              action="submit.php"
+              method="POST"
+              target="_blank">
+
+            <!-- Personal Information -->
+            <h3>Personal Information</h3>
+
+            <label for="name">Full Name *</label>
+            <input type="text"
+                   name="name"
+                   id="name"
+                   placeholder="Enter your full name"
+                   required>
+
+            <label for="dob">Date of Birth *</label>
+            <input type="date"
+                   name="dob"
+                   id="dob"
+                   required>
+
+            <label for="email">Email Address *</label>
+            <input type="email"
+                   name="email"
+                   id="email"
+                   placeholder="Enter your email address"
+                   required>
+
+            <label for="mobile">Mobile Number *</label>
+            <input type="tel"
+                   name="mobile"
+                   id="mobile"
+                   maxlength="10"
+                   pattern="[0-9]{10}"
+                   placeholder="Enter 10-digit mobile number"
+                   required>
+
+            <label for="gender">Gender *</label>
+            <select name="gender" id="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+            </select>
+
+
+            <!-- Education Information -->
+            <h3>Education Information</h3>
+
+            <label for="course">Preferred Course *</label>
+            <select name="course" id="course" required>
+                <option value="">Select Course</option>
+                <option value="B.E. / B.Tech">B.E. / B.Tech</option>
+                <option value="BCA">BCA</option>
+                <option value="B.Sc.">B.Sc.</option>
+                <option value="MCA">MCA</option>
+                <option value="M.Tech">M.Tech</option>
+            </select>
+
+            <label for="qualification">Last Qualification *</label>
+            <input type="text"
+                   name="qualification"
+                   id="qualification"
+                   placeholder="Example: PUC / 12th"
+                   required>
+
+            <label for="marks">Marks / CGPA</label>
+            <input type="text"
+                   name="marks"
+                   id="marks"
+                   placeholder="Example: 85% or 8.5">
+
+            <label for="city">City</label>
+            <input type="text"
+                   name="city"
+                   id="city"
+                   placeholder="Enter your city">
+
+            <label for="address">Full Address *</label>
+            <textarea name="address"
+                      id="address"
+                      rows="3"
+                      placeholder="Enter your full address"
+                      required></textarea>
+
+
+            <!-- Confirmation -->
+            <div class="checkbox">
+                <input type="checkbox"
+                       name="confirm"
+                       id="confirm"
+                       value="yes"
+                       required>
+
+                <label for="confirm">
+                    I confirm that the details are correct.
+                </label>
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="button-group">
+
+                <button type="reset" class="reset-btn">
+                    Reset Form
+                </button>
+
+                <button type="submit" class="submit-btn">
+                    Submit Application
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
